@@ -36,3 +36,10 @@
     transform: rotate(360deg);
   }
 }
+.navbar-dark .navbar-toggler{
+  border-color: #fff;
+}
+
+.navbar-dark .navbar-toggler-icon {
+  background-image:var(--bs-navbar-toggler-icon-bg);
+}
